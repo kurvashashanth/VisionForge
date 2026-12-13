@@ -42,10 +42,4 @@ VisionForge is an AI-powered image generation platform that transforms text prom
 
 An interactive AI image generation platform that converts text descriptions into creative images and demonstrates practical applications of Generative AI and Prompt Engineering.
 
-## 📌 Project Status
 
-🚧 Planned — Development will begin soon.
-
----
-
-**Developed as part of an AI & Data Science Project Portfolio.**
